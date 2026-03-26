@@ -1,0 +1,5 @@
+[
+  { "slug": "gh", "url": "https://github.com/yourusername" },
+  { "slug": "yt", "url": "https://youtube.com" },
+  { "slug": "cf", "url": "https://cloudflare.com" }
+]

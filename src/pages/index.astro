@@ -1,17 +1,17 @@
 ---
-
+import links from '../data/links.json';
 ---
-
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Short Links</title>
+  </head>
+  <body>
+    <h1>My Short Links</h1>
+    <ul>
+      {links.map(link => (
+        <li><a href={link.url}>/{link.slug}</a> → {link.url}</li>
+      ))}
+    </ul>
+  </body>
 </html>
